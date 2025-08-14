@@ -1,0 +1,37 @@
+body{
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    font-size: 2rem;
+    text-align: center;
+}
+
+#textBox{
+    text-align: center;
+    font-size: large;
+    font-weight: 700;
+}
+#myButton{
+    cursor: pointer;
+    border-radius: 5px;
+    border: none;
+    background-color: rgb(32, 175, 231);
+    font-size: 1.5rem;
+    color: white;
+    padding: 5px 10px;
+    font-weight: bold;
+    
+}
+#myButton:hover{
+    transition: 0.25s;
+    background-color: skyblue;
+}
+
+#myButton:active{
+    background-color: rgb(68, 192, 241);
+}
+
+input{
+    font-size: 2rem;
+    width: 150px;
+    text-align: center;
+    font-weight: bold;
+}
